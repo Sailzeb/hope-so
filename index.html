@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no">
+<title>Mastery - Expert MCQ Learning OS</title>
+<link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#1E2128">
+<link rel="icon" href="./icons/icon-192.png">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body data-theme="paper">
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">M</div><div><h1>Mastery</h1><small>Expert Learning OS</small></div></div>
+    <nav class="nav">
+      <div class="nav-label">Learn</div>
+      <a class="nav-item" href="#/dashboard"><span class="ico">▤</span> Dashboard</a>
+      <a class="nav-item" href="#/library"><span class="ico">◫</span> Library</a>
+      <div class="nav-label">Practice</div>
+      <a class="nav-item" href="#/custom"><span class="ico">◩</span> Custom Practice</a>
+      <a class="nav-item" href="#/bookmarks"><span class="ico">★</span> Bookmarks</a>
+      <a class="nav-item" href="#/history"><span class="ico">◷</span> History</a>
+      <div class="nav-label">Manage</div>
+      <a class="nav-item" href="#/admin"><span class="ico">⚙</span> Admin Panel</a>
+      <a class="nav-item" href="#/settings"><span class="ico">◑</span> Settings</a>
+    </nav>
+    <div class="sidebar-foot"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;"><span style="font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;">Progress</span><span class="badge" id="streakBadge">🔥 0</span></div><div class="progress-bar"><div class="progress-fill" id="globalProgress" style="width:0%"></div></div><div class="progress-mini" id="globalProgressText" style="margin-top:8px;">Loading...</div></div>
+  </aside>
+  <main class="main">
+    <div class="topbar"><button class="btn btn-ghost" id="menuBtn">☰</button><div style="font-weight:800;font-family:var(--font-content);">Mastery</div><button class="btn btn-sm" id="installBtn" style="display:none;">Install</button></div>
+    <div class="content" id="app"><div class="card">Loading Mastery OS...</div></div>
+  </main>
+</div>
+<div class="bottom-nav" id="bottomNav"><button data-go="#/dashboard"><span class="glyph">▤</span>Papers</button><button data-go="#/library"><span class="glyph">◫</span>Library</button><button data-go="#/custom"><span class="glyph">◩</span>Practice</button><button data-go="#/admin"><span class="glyph">⚙</span>Admin</button><button data-go="#/settings"><span class="glyph">◑</span>Settings</button></div>
+<div class="modal-backdrop" id="modal"><div class="modal" id="modalBox"></div></div>
+
+<script>
+window.addEventListener('error', function(e){
+  console.error('JS Error:', e.message, e.filename, e.lineno);
+});
+</script>
+
+<script src="./js/app.js"></script>
+
+<script>
+let deferredPrompt;
+const installBtn = document.getElementById('installBtn');
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredPrompt = e; if (installBtn) installBtn.style.display = 'inline-flex'; });
+if (installBtn) { installBtn.addEventListener('click', async () => { if (!deferredPrompt) return; deferredPrompt.prompt(); await deferredPrompt.userChoice; deferredPrompt = null; installBtn.style.display = 'none'; }); }
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  });
+}
+</script>
+</body>
+</html>

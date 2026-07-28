@@ -1,0 +1,130 @@
+{
+  "topic": "Sample - Thyroid Gland Anatomy",
+  "blueprint": [
+    "Definition",
+    "Anatomy & Relations",
+    "Blood Supply",
+    "Embryology",
+    "Clinical Correlations",
+    "High-Yield"
+  ],
+  "mcqs": [
+    {
+      "number": 1,
+      "difficulty": "Beginner",
+      "phase": "Phase 1 - Basic concepts",
+      "learningObjective": "Recall anatomical location of thyroid gland",
+      "question": "Where is the thyroid gland located?",
+      "options": {
+        "A": "Anterior neck at C5-T1, with isthmus over 2nd-4th tracheal rings",
+        "B": "Posterior mediastinum behind esophagus",
+        "C": "Anterior mediastinum",
+        "D": "Supraclavicular fossa only"
+      },
+      "correctAnswer": "A",
+      "explanation": {
+        "correct": "Thyroid lies in anterior neck, C5-T1, isthmus overlies 2nd-4th tracheal rings, lobes wrap around trachea.",
+        "incorrect": {
+          "B": "Posterior mediastinum contains esophagus, not thyroid.",
+          "C": "Anterior mediastinum contains thymus, not thyroid.",
+          "D": "Too limited."
+        }
+      },
+      "clinicalPearl": "Isthmus over 2-4 rings is why midline neck swelling moving with deglutition suggests thyroid.",
+      "examTrap": "Students think thyroid is at C3-C4 like carotid bifurcation \u2014 but thyroid is lower, C5-T1.",
+      "memoryAid": "Think bow-tie around windpipe at necklace level.",
+      "conceptConnections": "Connects to trachea, RLN, parathyroids.",
+      "masteryCheck": "If isthmus enlarged, what clinical sign on trachea?"
+    },
+    {
+      "number": 2,
+      "difficulty": "Intermediate",
+      "phase": "Phase 2 - Understanding",
+      "learningObjective": "Understand blood supply and nerve relations",
+      "question": "Which artery is most at risk of injuring the external laryngeal nerve during ligation?",
+      "options": {
+        "A": "Superior thyroid artery",
+        "B": "Inferior thyroid artery",
+        "C": "Thyroid ima artery",
+        "D": "Inferior laryngeal artery"
+      },
+      "correctAnswer": "A",
+      "explanation": {
+        "correct": "External laryngeal nerve runs close to superior thyroid artery near superior pole.",
+        "incorrect": {
+          "B": "Inferior relates to RLN.",
+          "C": "Thyroid ima variable midline.",
+          "D": "No surgical relevance."
+        }
+      },
+      "clinicalPearl": "External laryngeal injury -> weak voice, cannot hit high pitch.",
+      "examTrap": "Confusing RLN vs external laryngeal.",
+      "memoryAid": "SUPERior = External near it.",
+      "conceptConnections": "Links to superior laryngeal nerve.",
+      "masteryCheck": "What voice change?"
+    }
+  ],
+  "masterSummary": "Thyroid is endocrine gland in anterior neck...",
+  "cheatSheet": "LOCATION: C5-T1\nSUPPLY: STA, ITA, IMA 10%\nNERVES: RLN, Ext Laryngeal",
+  "keyTables": [
+    {
+      "title": "Thyroid vs Parathyroid",
+      "headers": [
+        "Feature",
+        "Thyroid",
+        "Parathyroid"
+      ],
+      "rows": [
+        [
+          "Number",
+          "1 gland",
+          "4 glands"
+        ],
+        [
+          "Hormone",
+          "T3/T4",
+          "PTH"
+        ]
+      ]
+    }
+  ],
+  "flowcharts": [
+    {
+      "title": "Thyroid Nodule Workup",
+      "steps": [
+        "Palpable nodule",
+        "TSH + US",
+        "TIRADS",
+        "FNA"
+      ]
+    }
+  ],
+  "vivaQuestions": [
+    {
+      "question": "Why thyroid moves with deglutition?",
+      "answer": "Pretracheal fascia attaches to larynx."
+    }
+  ],
+  "highYieldFacts": [
+    "Weight 15-25g",
+    "Isthmus over 2-4 rings"
+  ],
+  "examTraps": [
+    "RLN vs external laryngeal"
+  ],
+  "rapidFire": {
+    "questions": [
+      {
+        "question": "Isthmus overlies which rings?",
+        "options": {
+          "A": "2-4",
+          "B": "1-2"
+        },
+        "correctAnswer": "A"
+      }
+    ],
+    "answerKey": [
+      "A"
+    ]
+  }
+}
